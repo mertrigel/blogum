@@ -1,22 +1,13 @@
 const YAZILAR = [
   {
-    baslik: "Gece yarısı aklıma takılan şeyler",
+    baslik: "Merhaba",
     tarih: "29 Nov 2026",
-    saat: "1:23 AM",
+    saat: "01:55 AM",
     yer: "Ankara",
     icerik: [
-      "Bazen gün içinde hiç vakit bulamadığın düşünceler, tam uyumaya geçerken sıraya giriyor. Eskiden bunları not almaya üşenirdim, şimdi kendi köşemde durması fikri hoşuma gidiyor.",
-      "Kalabalık ekranlar ve bildirimler yerine sade bir sayfa açıp sadece okumak gerçekten zihni dinlendiriyor."
+      "Merhaba,",
+      "Uzun yıllardır aklımda bulunan ve önceki senelerde 1-2 kez deneyip daha sonra halletmekte zorlanıp vazgeçtiğim bir girişimi bu geceden itibaren tekrar başlatıyorum.",
+      "Kendi fikirlerimi yazıya döktüğüm, izlediğim filmleri yorumladığım, gündeme dair veya öylesine konuştuğum, önerilerde bulunduğum bir blog kurmak uzun süredir hayalimdi.",
+      "Herhangi bir sosyal medya hesabım yok, dolayısıyla bu blog benim için çok daha değerli, esasında minimalist bir tasarım kullandım, çok da bozmayacağım fakat birkaç ekleme yapabilirim."
     ]
   },
-  {
-    baslik: "Sade şeylerin iyi hissettirmesi",
-    tarih: "28 Nov 2026",
-    saat: "10:15 PM",
-    yer: "Ankara",
-    icerik: [
-      "Fazla süsü, gürültüyü ve aceleyi çıkardığında geriye sadece asıl olan kalıyor.",
-      "Bu blog da tam öyle olsun istiyorum; açtığında yormayan, kendi halinde duran bir defter."
-    ]
-  }
-];
