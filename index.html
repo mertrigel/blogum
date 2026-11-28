@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kişisel Blog</title>
+  <title>Rigel</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="container">
-    <aside class="intro">
-      <h1 class="site-title">Kişisel Notlar</h1>
+    <aside id="intro" class="intro">
+      <h1 class="site-title">Rigel</h1>
       <p class="bio">
         Kafama takılan düşünceler, okuduklarım ve gündelik hayattan kısa notlar.
       </p>
@@ -21,12 +21,14 @@
   <script src="yazilar.js"></script>
   <script>
     const app = document.getElementById("app");
+    const intro = document.getElementById("intro");
     const params = new URLSearchParams(window.location.search);
     const postId = params.get("yazi");
 
     if (postId !== null && YAZILAR[postId]) {
       const yazi = YAZILAR[postId];
-      document.title = `${yazi.baslik} — Kişisel Notlar`;
+      document.title = `${yazi.baslik} — Rigel`;
+      intro.style.display = "none";
 
       app.innerHTML = `
         <a href="index.html" class="back-link">← Tüm yazılar</a>
@@ -39,7 +41,7 @@
         </article>
       `;
     } else {
-      document.title = "Kişisel Notlar";
+      document.title = "Rigel";
       app.innerHTML = `
         <div class="post-list">
           ${YAZILAR.map((yazi, index) => `
