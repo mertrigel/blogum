@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #464e56;
+  color: #eceff2;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.7;
+  padding: 48px 20px;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.intro {
+  width: 210px;
+  flex-shrink: 0;
+}
+
+.site-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.bio {
+  font-size: 0.92rem;
+  color: #c5cdd4;
+  line-height: 1.6;
+}
+
+.content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-item {
+  display: block;
+  text-decoration: none;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.post-item:hover .post-item-title {
+  text-decoration: underline;
+}
+
+.post-item-title {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #f5f7f9;
+  margin-bottom: 4px;
+}
+
+.post-item-meta {
+  font-size: 0.82rem;
+  color: #aeb7c0;
+}
+
+.back-link {
+  display: inline-block;
+  color: #c5cdd4;
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin-bottom: 24px;
+}
+
+.back-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.post-detail-title {
+  font-size: 1.55rem;
+  line-height: 1.35;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.post-meta {
+  font-size: 0.85rem;
+  color: #aeb7c0;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.post-body p {
+  margin-bottom: 18px;
+  font-size: 1rem;
+  color: #eceff2;
+}
+
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .intro {
+    width: 100%;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .content {
+    max-width: 100%;
+  }
+}
