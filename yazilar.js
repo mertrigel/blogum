@@ -1,8 +1,8 @@
 const YAZILAR = [
   {
     baslik: "Gece yarısı aklıma takılan şeyler",
-    tarih: "29 Kasım 2026",
-    saat: "01:23",
+    tarih: "29 Nov 2026",
+    saat: "1:23 AM",
     yer: "Ankara",
     icerik: [
       "Bazen gün içinde hiç vakit bulamadığın düşünceler, tam uyumaya geçerken sıraya giriyor. Eskiden bunları not almaya üşenirdim, şimdi kendi köşemde durması fikri hoşuma gidiyor.",
@@ -11,8 +11,8 @@ const YAZILAR = [
   },
   {
     baslik: "Sade şeylerin iyi hissettirmesi",
-    tarih: "28 Kasım 2026",
-    saat: "22:15",
+    tarih: "28 Nov 2026",
+    saat: "10:15 PM",
     yer: "Ankara",
     icerik: [
       "Fazla süsü, gürültüyü ve aceleyi çıkardığında geriye sadece asıl olan kalıyor.",
