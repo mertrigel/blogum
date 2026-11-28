@@ -10,4 +10,5 @@ const YAZILAR = [
       "Kendi fikirlerimi yazıya döktüğüm, izlediğim filmleri yorumladığım, gündeme dair veya öylesine konuştuğum, önerilerde bulunduğum bir blog kurmak uzun süredir hayalimdi.",
       "Herhangi bir sosyal medya hesabım yok, dolayısıyla bu blog benim için çok daha değerli, esasında minimalist bir tasarım kullandım, çok da bozmayacağım fakat birkaç ekleme yapabilirim."
     ]
-  ];
+  }
+];
