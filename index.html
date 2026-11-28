@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kişisel Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="intro">
+      <h1 class="site-title">Kişisel Notlar</h1>
+      <p class="bio">
+        Kafama takılan düşünceler, okuduklarım ve gündelik hayattan kısa notlar.
+      </p>
+    </aside>
+
+    <main id="app" class="content"></main>
+  </div>
+
+  <script src="yazilar.js"></script>
+  <script>
+    const app = document.getElementById("app");
+    const params = new URLSearchParams(window.location.search);
+    const postId = params.get("yazi");
+
+    if (postId !== null && YAZILAR[postId]) {
+      const yazi = YAZILAR[postId];
+      document.title = `${yazi.baslik} — Kişisel Notlar`;
+
+      app.innerHTML = `
+        <a href="index.html" class="back-link">← Tüm yazılar</a>
+        <article class="post-detail">
+          <h2 class="post-detail-title">${yazi.baslik}</h2>
+          <div class="post-meta">${yazi.tarih} • ${yazi.saat} • ${yazi.yer}</div>
+          <div class="post-body">
+            ${yazi.icerik.map(p => `<p>${p}</p>`).join("")}
+          </div>
+        </article>
+      `;
+    } else {
+      document.title = "Kişisel Notlar";
+      app.innerHTML = `
+        <div class="post-list">
+          ${YAZILAR.map((yazi, index) => `
+            <a href="?yazi=${index}" class="post-item">
+              <div class="post-item-title">${yazi.baslik}</div>
+              <div class="post-item-meta">${yazi.tarih} • ${yazi.saat}</div>
+            </a>
+          `).join("")}
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
