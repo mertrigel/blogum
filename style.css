@@ -4,9 +4,12 @@
   padding: 0;
 }
 
+html,
 body {
-  background-color: #26343e;
-  color: #e4eaf0;
+  width: 100%;
+  min-height: 100%;
+  background-color: #182229;
+  color: #dfe7ee;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
@@ -18,13 +21,16 @@ a {
 }
 
 .container {
+  width: 100%;
   max-width: 660px;
-  margin: 0 auto;
-  padding: 72px 24px 96px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 76px 24px 96px;
 }
 
 .content {
   width: 100%;
+  margin: 0 auto;
 }
 
 .post-list {
@@ -35,41 +41,42 @@ a {
 
 .post-item {
   display: block;
+  width: 100%;
   padding: 20px 22px;
   border-radius: 10px;
-  background-color: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(228, 234, 240, 0.08);
+  background-color: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(223, 231, 238, 0.07);
   transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
 }
 
 .post-item:hover {
-  background-color: rgba(255, 255, 255, 0.065);
-  border-color: rgba(228, 234, 240, 0.2);
+  background-color: rgba(255, 255, 255, 0.055);
+  border-color: rgba(223, 231, 238, 0.18);
   transform: translateY(-1px);
 }
 
 .post-item-title {
   font-size: 1.15rem;
   font-weight: 500;
-  color: #f3f7fa;
+  color: #f0f5f9;
   margin-bottom: 4px;
 }
 
 .post-item-meta {
   font-size: 0.85rem;
-  color: #93a4b2;
+  color: #8b9ca9;
 }
 
 .back-link {
   display: inline-block;
   font-size: 0.9rem;
-  color: #a9b8c4;
+  color: #9fb0bd;
   margin-bottom: 32px;
   transition: color 0.15s ease;
 }
 
 .back-link:hover {
-  color: #f3f7fa;
+  color: #f0f5f9;
 }
 
 .post-detail-title {
@@ -77,20 +84,20 @@ a {
   font-weight: 600;
   line-height: 1.3;
   letter-spacing: -0.02em;
-  color: #f7fafc;
+  color: #f5f9fc;
   margin-bottom: 10px;
 }
 
 .post-meta {
   font-size: 0.875rem;
-  color: #93a4b2;
+  color: #8b9ca9;
   margin-bottom: 34px;
   padding-bottom: 20px;
-  border-bottom: 1px solid rgba(228, 234, 240, 0.12);
+  border-bottom: 1px solid rgba(223, 231, 238, 0.1);
 }
 
 .post-body p {
   font-size: 1.0625rem;
-  color: #dde5ec;
+  color: #d8e1e8;
   margin-bottom: 20px;
 }
