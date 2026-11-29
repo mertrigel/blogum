@@ -53,10 +53,12 @@ a {
 }
 
 .post-item-meta {
-  flex: 0 0 115px;
+  order: -1;
+  flex: 0 0 175px;
   font-size: 0.875rem;
   color: #8b9ca9;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .post-item-title {
